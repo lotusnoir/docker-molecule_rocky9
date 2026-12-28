@@ -16,7 +16,7 @@ RUN echo 'max_parallel_downloads=10' >> /etc/dnf/dnf.conf \
     && dnf -y update \
     && dnf -y install \
         cronie dbus gnupg2 hostname initscripts iproute kmod logrotate \
-        openssh-server procps-ng python3-cryptography python3-pip python3-pyyaml sudo tar vim wget \
+        openssh-clients openssh-server procps-ng python3-cryptography python3-pip python3-pyyaml sudo tar vim wget \
         which \
     && dnf clean all \
     && dnf makecache \
